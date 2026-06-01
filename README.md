@@ -9,7 +9,7 @@
 MARVAL is an integrated platform for quantitative cerebrovascular morphometry from time-of-flight magnetic resonance angiography (TOF-MRA). It was developed to make brain-vessel morphology measurable at population scale, from automated vessel segmentation to imaging-derived phenotype (IDP) extraction, standard-template construction, and group-level association analysis.
 
 <p align="center">
-  <img src="assets/figures/graphical_abstract_readme.png" alt="Graphical overview of MARVAL" width="100%">
+  <img src="assets/figures/graphical_abstract_readme.jpg" alt="Graphical overview of MARVAL" width="100%">
 </p>
 
 ## Publication
@@ -32,7 +32,7 @@ MARVAL combines four core components:
 4. **Group-analysis tools and a standard template framework** supporting population-level morphometry, including the Chinese Human Cerebrovascular Template (CHC-Template).
 
 <p align="center">
-  <img src="assets/figures/figure1_platform_overview_readme.png" alt="Schematic overview of the MARVAL platform" width="88%">
+  <img src="assets/figures/figure1_platform_overview_readme.jpg" alt="Schematic overview of the MARVAL platform" width="88%">
 </p>
 
 ## Study Highlights
@@ -46,19 +46,19 @@ Using MARVAL, the study:
 - analyzed 8,994 acute ischemic stroke patients with high-quality TOF-MRA from CNSR-III and identified cerebrovascular morphometric markers associated with functional disability, recurrence, and mortality.
 
 <p align="center">
-  <img src="assets/figures/figure3_normative_template_readme.png" alt="Normative aging trajectories and cerebrovascular template" width="88%">
+  <img src="assets/figures/figure3_normative_template_readme.jpg" alt="Normative aging trajectories and cerebrovascular template" width="88%">
 </p>
 
 ## Figures
 
 The `assets/figures/` directory contains public-facing figures associated with the MARVAL study:
 
-- `graphical_abstract.png`: graphical abstract of the study.
-- `figure1_platform_overview.png`: MARVAL dataset construction, segmentation, phenotyping, and group-analysis workflow.
-- `figure2_segmentation_idp_maps.png`: representative segmentation and spatial IDP maps.
-- `figure3_normative_template.png`: normative trajectories and CHC-Template visualization.
-- `figure4_nonimaging_associations.png`: associations between cerebrovascular morphology and non-imaging phenotypes.
-- `figure5_stroke_prognosis.png`: associations between cerebrovascular morphology and stroke prognosis.
+- `graphical_abstract.jpg`: graphical abstract of the study.
+- `figure1_platform_overview.jpg`: MARVAL dataset construction, segmentation, phenotyping, and group-analysis workflow.
+- `figure2_segmentation_idp_maps.jpg`: representative segmentation and spatial IDP maps.
+- `figure3_normative_template.jpg`: normative trajectories and CHC-Template visualization.
+- `figure4_nonimaging_associations.jpg`: associations between cerebrovascular morphology and non-imaging phenotypes.
+- `figure5_stroke_prognosis.jpg`: associations between cerebrovascular morphology and stroke prognosis.
 
 Please cite the paper when reusing the figures or describing the MARVAL framework.
 
