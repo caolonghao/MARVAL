@@ -1,6 +1,10 @@
-# MARVAL
+<p align="center">
+  <img src="assets/figures/marval_icon.png" alt="MARVAL logo" width="520">
+</p>
 
-**Morphological Analysis of ceRebroVAscuLature**
+<h1 align="center">MARVAL</h1>
+
+<p align="center"><strong>Morphological Analysis of ceRebroVAscuLature</strong></p>
 
 MARVAL is an integrated platform for quantitative cerebrovascular morphometry from time-of-flight magnetic resonance angiography (TOF-MRA). It was developed to make brain-vessel morphology measurable at population scale, from automated vessel segmentation to imaging-derived phenotype (IDP) extraction, standard-template construction, and group-level association analysis.
 
