@@ -20,7 +20,7 @@ Yarong Ding, Longhao Cao, Zhe Wang, Dawei Li, Junyu Chen, Yong Jiang, Jing Jing,
 Published in **Science Bulletin**.
 
 - Article page: https://www.sciencedirect.com/science/article/pii/S2095927326005463
-- DOI: coming soon / to be confirmed from the final publisher record
+- DOI: https://doi.org/10.1016/j.scib.2026.05.044
 
 ## What MARVAL Provides
 
@@ -85,7 +85,7 @@ Clinical data, protected cohort information, and non-public model assets will on
 
 ## Citation
 
-A formal BibTeX entry will be added once the final DOI and publication metadata are confirmed.
+A formal BibTeX entry will be updated as additional publication metadata become available.
 
 ```bibtex
 @article{ding_marval_2026,
@@ -93,7 +93,7 @@ A formal BibTeX entry will be added once the final DOI and publication metadata 
   author  = {Ding, Yarong and Cao, Longhao and Wang, Zhe and Li, Dawei and Chen, Junyu and Jiang, Yong and Jing, Jing and Pan, Yuesong and Gu, Weibin and Guo, Cang and Chen, Siding and Wang, Chaoyue and Meng, Xia and Li, Hao and Li, Zixiao and Liu, Liping and Wang, Yilong and Zhao, Xingquan and Wang, Yongjun},
   journal = {Science Bulletin},
   year    = {2026},
-  doi     = {to be confirmed}
+  doi     = {10.1016/j.scib.2026.05.044}
 }
 ```
 
